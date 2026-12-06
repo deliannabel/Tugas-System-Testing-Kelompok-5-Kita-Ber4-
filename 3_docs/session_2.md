@@ -1,4 +1,4 @@
-|----------------------------------------------|
+----------------------------------------------|
 | ="Progress Session 2" | =""          | =""                                                                       | =""           | =""                                                                                                                                        |
 | ="No"                 | ="Date"      | ="Activiy"                                                                | ="PIC"        | ="Description"                                                                                                                             |
 | ="1"                  | ="1/12/2026" | ="Finalized the selected open-source application with lecturer approval." | ="All member" | ="https://github.com/HmdNvd/Simple-Expense-Tracker"                                                                                        |
