@@ -1,0 +1,6 @@
+| Progress Session 3 (4 Dec - 10 Dec) |            |                                                                       |            |                                                                                                                                         |
+|--------------------|------------|-----------------------------------------------------------------------|------------|-----------------------------------------------------------------------------------------------------------------------------------------|
+| No                 | Date       | Activiy                                                               | PIC        | Description                                                                                                                             |
+| 1                  | 10/12/2026  | Finalized 20 test cases for Black Box Testing and assigned 5 test cases to each team member as PIC | All member |                                                                                         |
+| 2                  | 10/12/2026  | Finalized 20 test cases for White Box Testing and assigned 5 test cases to each team member as PIC | All member |  |
+| 3                  | 10/12/2026  | Finalized 5 test cases for System Integration Testing to be worked on collaboratively by the team | All member |  |
