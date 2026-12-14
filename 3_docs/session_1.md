@@ -1,4 +1,4 @@
-| Progress Session 1 |            |                                                                      |            |                                                                           |
+| Progress Session 1 (19 Nov - 26 Nov) |            |                                                                      |            |                                                                           |
 |--------------------|------------|----------------------------------------------------------------------|------------|---------------------------------------------------------------------------|
 | No                 | Date       | Activiy                                                              | PIC        | Description                                                               |
 | 1                  | 25/11/2026 | Created a GitHub repository for the software testing project         | All member | https://github.com/deliannabel/Tugas-System-Testing-Kelompok-5-Kita-Ber4- |
